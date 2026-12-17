@@ -1,8 +1,8 @@
 # Last Cookie Excuse 🍪
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-ff69b4)](https://make.fun/c/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
-[![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47.svg)](https://make.fun/competitions/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
+[![Rank](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/janiyabautista613/last-cookie-dec17/rank.svg)](https://make.fun/competitions/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
+[![Reward](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/janiyabautista613/last-cookie-dec17/reward.svg)](https://make.fun/competitions/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
 
 > I held a fair vote for the last cookie: turnout was one, I won, and a recount is now impossible.
 
